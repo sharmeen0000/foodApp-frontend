@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Plate / Cloche Dome and Utensils in White -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28 C41,28 30,38 28,50 L80,50 C78,38 67,28 54,28 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51,24 C51,22.3 52.3,21 54,21 C55.7,21 57,22.3 57,24 L57,28 L51,28 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,53 C24,51.9 24.9,51 26,51 L82,51 C83.1,51 84,51.9 84,53 L84,55 C84,56.1 83.1,57 82,57 L26,57 C24.9,57 24,56.1 24,55 Z" />
+    <!-- Fork left, Spoon right below -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,62 L40,84 C40,85.1 39.1,86 38,86 C36.9,86 36,85.1 36,84 L36,62 C34,62 33,63 33,65 L33,72 C33,74 35,76 37,76 L37,84 C37,84.6 37.4,85 38,85 C38.6,85 39,84.6 39,84 L39,76 C41,76 43,74 43,72 L43,65 C43,63 42,62 40,62 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,62 C65,62 63,65 63,69 C63,73 66,76 68,76 L68,84 C68,85.1 68.9,86 70,86 C71.1,86 72,85.1 72,84 L72,76 C74,76 77,73 77,69 C77,65 75,62 72,62 Z" />
+</vector>

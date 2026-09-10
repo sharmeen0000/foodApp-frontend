@@ -1,0 +1,6 @@
+{
+  "name": "FoodEx",
+  "description": "Zomato-style food delivery app with restaurant discovery, menus, live cart, checkout, order tracking, reviews, and Firebase integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
